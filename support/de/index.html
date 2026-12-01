@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support für Camera Offload</title><style>
+:root{--bg:#fbfbfd;--fg:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--accent:#0a66d8}
+@media (prefers-color-scheme:dark){:root{--bg:#111113;--fg:#f5f5f7;--muted:#a1a1a6;--line:#2c2c2e;--accent:#5aa9ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:680px;margin:0 auto;padding:56px 20px 80px}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:0 0 6px}
+h2{font-size:21px;letter-spacing:-.01em;margin:36px 0 8px}
+p,li{color:var(--fg)}
+.date{color:var(--muted);margin:0 0 28px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+code{font:15px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:5px;word-break:break-all}
+nav{display:flex;justify-content:flex-end;gap:14px;font-size:15px;margin-bottom:28px}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style></head>
+<body><main><nav><a href="../" hreflang="en">English</a></nav>
+<h1>Support für Camera Offload</h1>
+<p>Brauchst du Hilfe oder hast du einen Fehler gefunden? Schreib an <a href="mailto:rhymes_abject3y@icloud.com">rhymes_abject3y@icloud.com</a>. Ich antworte normalerweise innerhalb weniger Tage.</p>
+<p>Damit ich das Problem schnell finde, gib bitte Folgendes an:</p>
+<ul>
+<li>Deine macOS-Version und die Version von Camera Offload (Camera Offload &gt; Über Camera Offload)</li>
+<li>Die Kamera oder den Kartentyp und das Ziellaufwerk</li>
+<li>Was du gemacht hast, was du erwartet hast und was stattdessen passiert ist</li>
+<li>Einen Screenshot, falls vorhanden</li>
+</ul>
+<h2>Voraussetzungen</h2>
+<p>Camera Offload läuft ab macOS 26, auf Macs mit Apple Chip und Intel.</p>
+<h2>Meine Karte wird angezeigt, aber die App kann sie nicht lesen</h2>
+<p>Beim ersten Anschliessen einer Karte fragt macOS nach einer Erlaubnis. Klicke in der Seitenleiste auf «Allow Access» und dann im neuen Fenster nochmals auf «Allow Access». Das musst du nur einmal machen, es gilt auch für Karten, die du später anschliesst.</p>
+<h2>Ein Ziel fehlt oder kann nicht beschrieben werden</h2>
+<p>Prüfe, ob das Laufwerk angeschlossen ist und genug freien Platz hat. Wenn der Ordner verschoben oder umbenannt wurde, wähle ihn im Bereich «Destinations» neu aus.</p>
+<h2>Werden meine Kopien geprüft?</h2>
+<p>Ja. Nach dem Kopieren wird jede Datei nochmals gelesen und per Prüfsumme verglichen. Neben dem Material wird ein Manifest (MHL) gespeichert. Stimmt eine Datei nicht überein, meldet die App das. Eine Abweichung zählt nie als Erfolg.</p>
+<h2>Warum kopiert die App nicht jede Datei nochmals?</h2>
+<p>Dateien, die schon im Ziel liegen, werden vor dem Start gezählt und übersprungen. Ein zweiter Offload derselben Karte kopiert also nur, was neu ist.</p>
+<h2>Sammelt die App meine Daten?</h2>
+<p>Nein. Camera Offload hat keinen Netzwerkzugriff und sammelt nichts. Siehe Datenschutzerklärung: <a href="https://jweberch.github.io/camera-offload-site/privacy/de/">https://jweberch.github.io/camera-offload-site/privacy/de/</a></p>
+<h2>Neu anfangen</h2>
+<p>Um die App zurückzusetzen, beende sie und lösche den Ordner <code>~/Library/Containers/jweberch.Camera-Offload</code>. Damit werden deine gespeicherten Karten, Ziele und Einstellungen entfernt, nicht aber dein Material.</p>
+<footer>Camera Offload · © 2026 Jannik Weber · <a href="../../privacy/de/">Datenschutz</a></footer></main></body></html>

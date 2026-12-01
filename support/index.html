@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camera Offload Support</title><style>
+:root{--bg:#fbfbfd;--fg:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--accent:#0a66d8}
+@media (prefers-color-scheme:dark){:root{--bg:#111113;--fg:#f5f5f7;--muted:#a1a1a6;--line:#2c2c2e;--accent:#5aa9ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:680px;margin:0 auto;padding:56px 20px 80px}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:0 0 6px}
+h2{font-size:21px;letter-spacing:-.01em;margin:36px 0 8px}
+p,li{color:var(--fg)}
+.date{color:var(--muted);margin:0 0 28px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+code{font:15px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:5px;word-break:break-all}
+nav{display:flex;justify-content:flex-end;gap:14px;font-size:15px;margin-bottom:28px}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style></head>
+<body><main><nav><a href="de/" hreflang="de">Deutsch</a></nav>
+<h1>Camera Offload Support</h1>
+<p>Need help or found a bug? Write to <a href="mailto:rhymes_abject3y@icloud.com">rhymes_abject3y@icloud.com</a>. I usually answer within a few days.</p>
+<p>To help me find the problem quickly, please include:</p>
+<ul>
+<li>Your macOS version and the Camera Offload version (Camera Offload &gt; About Camera Offload)</li>
+<li>The camera or card type, and the destination drive</li>
+<li>What you did, what you expected, and what happened instead</li>
+<li>A screenshot, if you have one</li>
+</ul>
+<h2>Requirements</h2>
+<p>Camera Offload runs on macOS 26 or later, on Apple silicon and Intel Macs.</p>
+<h2>My card shows up, but the app can't read it</h2>
+<p>The first time you connect a card, macOS asks you to allow access. Click Allow Access in the sidebar, then click Allow Access in the window that opens. You only need to do this once, and it also covers cards you connect later.</p>
+<h2>A destination is missing or can't be written to</h2>
+<p>Make sure the drive is connected and has enough free space. If the folder was moved or renamed, choose it again in the Destinations pane.</p>
+<h2>Are my copies checked?</h2>
+<p>Yes. After copying, every file is read back and compared with a checksum. A manifest (MHL) is written next to the footage. If a file doesn't match, the app tells you. It never counts a mismatch as a success.</p>
+<h2>Why doesn't the app copy every file again?</h2>
+<p>Files that are already in the destination are counted before you start and skipped, so a second offload of the same card only copies what's new.</p>
+<h2>Does the app collect my data?</h2>
+<p>No. Camera Offload has no network access and collects nothing. See the privacy policy: <a href="https://jweberch.github.io/camera-offload-site/privacy/">https://jweberch.github.io/camera-offload-site/privacy/</a></p>
+<h2>Start fresh</h2>
+<p>To reset the app, quit it and delete the folder <code>~/Library/Containers/jweberch.Camera-Offload</code>. This removes your saved cards, destinations and settings, but not your footage.</p>
+<footer>Camera Offload · © 2026 Jannik Weber · <a href="../privacy/">Privacy Policy</a></footer></main></body></html>
